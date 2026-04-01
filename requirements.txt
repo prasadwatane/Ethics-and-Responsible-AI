@@ -1,0 +1,11 @@
+pandas
+numpy
+scikit-learn
+flask
+matplotlib
+seaborn
+fairlearn
+jupyter
+imbalanced-learn
+joblib
+shap
