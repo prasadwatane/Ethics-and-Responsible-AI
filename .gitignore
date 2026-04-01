@@ -8,3 +8,5 @@ venv/
 .DS_Store
 *.joblib
 *.pkl
+daily_push.sh
+.current_day
